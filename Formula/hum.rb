@@ -2,27 +2,27 @@
 class Hum < Formula
   desc "Your YouTube Music and Spotify libraries in one terminal player"
   homepage "https://humtui.dev"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/bitknox/hum/releases/download/v0.2.0/hum-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "dac84d1468bcc3bf82bb73066454120eaef82c9fd75ef993d7228d7ab8f24392"
+      url "https://github.com/bitknox/hum/releases/download/v0.2.1/hum-0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "6b7fb54691edc852ac672ca0e1dcfb9fd7b093f348fdb4fb04dfa49da290d557"
     end
     on_intel do
-      url "https://github.com/bitknox/hum/releases/download/v0.2.0/hum-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "9910ae2982f3a19d2be248a377d66804dcf7acb4f7ff2368ea51de6ffe081aaf"
+      url "https://github.com/bitknox/hum/releases/download/v0.2.1/hum-0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "50a462a7dd3667d0be1229cd89304b363c6924f666967ca2f917d86451a5a122"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/bitknox/hum/releases/download/v0.2.0/hum-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "825b0061001099af5dd4d8b8405e3d3db5c412ea0f427e0c2f4e57b80c48966a"
+      url "https://github.com/bitknox/hum/releases/download/v0.2.1/hum-0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8f82b3a97e0a092f8b25b1d0272dd07039002e1bbfaf1957b19e3dad026f596c"
     end
     on_intel do
-      url "https://github.com/bitknox/hum/releases/download/v0.2.0/hum-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "359f5d47fe05505dec18a9a463db3969f9a7a08792f56013bb541e3573e88bf3"
+      url "https://github.com/bitknox/hum/releases/download/v0.2.1/hum-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f92c34a8603a7db7931bb489581ba4e1ccd1a15bb5bab8dd5a715bc9b489545b"
     end
   end
 
